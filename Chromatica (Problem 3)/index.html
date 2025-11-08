@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chromatica</title>
+  <style>
+    body {
+      margin: 0;
+      background: #111;
+      color: white;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    #graphCanvas {
+      width: 600px;
+      height: 600px;
+      border: 1px solid #555;
+      display: block;
+      margin-top: 20px;
+    }
+    .color-palette {
+      margin-top: 15px;
+    }
+    .color-btn {
+      width: 35px;
+      height: 35px;
+      border: 2px solid white;
+      border-radius: 50%;
+      margin: 5px;
+      cursor: pointer;
+      display: inline-block;
+    }
+    #controls {
+      margin-top: 15px;
+    }
+    button {
+      background: #2980b9;
+      border: none;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 0 5px;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #3498db;
+    }
+    #message {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>CHR⬠MATICA</h1>
+  <canvas id="graphCanvas"></canvas>
+  <div class="color-palette">
+    <div class="color-btn" style="background:#e74c3c;" data-color="#e74c3c"></div>
+    <div class="color-btn" style="background:#2ecc71;" data-color="#2ecc71"></div>
+    <div class="color-btn" style="background:#3498db;" data-color="#3498db"></div>
+  </div>
+
+  <div id="controls">
+    <button id="clearBtn">✖ Clear Node</button>
+    <button id="restartBtn">⟳ Restart</button>
+  </div>
+
+  <div id="message"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.155.0/build/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
